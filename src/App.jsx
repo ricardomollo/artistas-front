@@ -1,8 +1,13 @@
+import { Route, Routes } from "react-router-dom";
+
 function App() {
   return (
     <>
       <div>
-        Hola Mundo
+        <Routes>
+          <Route>
+          </Route>
+        </Routes>
       </div>
     </>
   );
