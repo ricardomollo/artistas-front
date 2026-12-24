@@ -6,7 +6,7 @@ function ArtistasList() {
 
   return (
     <div>
-      <h2>Listado de obras</h2>
+      <h2 className="mb-4">Listado de Artistas</h2>
     </div>
   );
 }
