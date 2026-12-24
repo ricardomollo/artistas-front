@@ -5,7 +5,7 @@ function App() {
     <>
       <div>
         <Routes>
-          <Route>
+          <Route path="/obras/*">
           </Route>
         </Routes>
       </div>
