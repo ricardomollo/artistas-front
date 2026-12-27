@@ -1,14 +1,19 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import ArtistaPage from './pages/ArtistaPage';
 
 function App() {
   return (
     <>
-      <div>
+      <Navbar />
+      <main className="container">
         <Routes>
-          <Route path="/obras/*">
-          </Route>
+          <Route path="/" element={<ArtistaPage />} />
+          <Route path="/artistas" element={<ArtistaPage />} />
+          <Route path="/artistas/:id" element={<ArtistaPage />} />
+          <Route path="*" element={<p>Ruta no encontrada</p>} />
         </Routes>
-      </div>
+      </main>
     </>
   );
 }
