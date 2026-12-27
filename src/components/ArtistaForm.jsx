@@ -75,7 +75,7 @@ function ArtistaForm({ onArtistaCreado }) {
       } else if (err.response.status === 404) {
         setErrores({ general: "No se encontró el recurso solicitado." });
       } else {
-        setErrores({ general: "No se pudo crear el artista." });
+        setErrores({ general: "No se pudo crear el artista, revise su conexión e inténtelo nuevamente." });
       }
     } finally {
       setEnviando(false);
