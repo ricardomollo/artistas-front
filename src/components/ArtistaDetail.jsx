@@ -133,7 +133,7 @@ function ArtistaDetail() {
   return (
     <div>
       <Link to="/artistas" className="btn btn-link ps-0 mb-3">
-        ← Volver a Artistas
+        Volver a Artistas
       </Link>
 
       {mensaje && <div className="alert alert-success">{mensaje}</div>}
