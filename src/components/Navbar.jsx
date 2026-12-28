@@ -14,9 +14,6 @@ function Navbar() {
         <NavLink className="nav-link" to="/artistas" end>
           Artistas
         </NavLink>
-        <NavLink className="nav-link" to="/artistas/crear">
-          Crear Artista
-        </NavLink>
         <NavLink className="nav-link" to="/exposiciones">
           Exposiciones
         </NavLink>

@@ -1,14 +1,17 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
 import ArtistasList from "../components/ArtistasList";
 
 function ArtistaPage() {
-  const [recargar, setRecargar] = useState(0);
-
   return (
-    <main>
-      <h1>Gestión de Artistas</h1>
-      <ArtistasList key={recargar} />
-    </main>
+    <div>
+      <div className="d-flex justify-content-between align-items-center mb-3">
+        <h1 className="mb-0">Gestión de Artistas</h1>
+        <Link to="/artistas/crear" className="btn btn-primary">
+          + Crear Artista
+        </Link>
+      </div>
+      <ArtistasList />
+    </div>
   );
 }
 

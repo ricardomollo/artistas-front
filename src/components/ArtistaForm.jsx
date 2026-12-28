@@ -58,15 +58,15 @@ function ArtistaForm({ onArtistaCreado }) {
         };
       }
 
-      const response = await api.post("/artistas/", payload);
+      const res = await api.post("/artistas/", payload);
 
-      setMensaje(`Artista "${response.data.nombre}" creado.`);
+      setMensaje(`Artista "${res.data.nombre}" creado.`);
       setNombre("");
       setBiografia("");
       setContacto("");
       setImagen(null);
 
-      if (onArtistaCreado) onArtistaCreado(response.data);
+      if (onArtistaCreado) onArtistaCreado(res.data);
     } catch (err) {
       if (!err.response) {
         setErrores({ general: "Error de red. No se pudo conectar con la API." });
@@ -84,7 +84,6 @@ function ArtistaForm({ onArtistaCreado }) {
 
   return (
     <form onSubmit={handleSubmit} className="card card-body mb-4">
-      <h2 className="h4 mb-3">Crear Artista</h2>
 
       {errores.general && (
         <div className="alert alert-danger">{errores.general}</div>
