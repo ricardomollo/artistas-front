@@ -39,7 +39,7 @@ function ArtistaDetail() {
       if (!err.response) {
         setErrorGeneral("Error de red. No se pudo conectar con la API.");
       } else if (err.response.status === 404) {
-        setErrorGeneral("El artista solicitado no existe (404).");
+        setErrorGeneral("El artista solicitado no se encontró.");
       } else {
         setErrorGeneral("No se pudo cargar la información del artista.");
       }
